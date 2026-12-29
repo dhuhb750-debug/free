@@ -24,13 +24,18 @@ proxies:
   servername: v5p.sabermusic.ir
 - name: 🇮🇷 IR 03 - xiaohe
   type: vless
-  server: v5p.sabermusic.ir
+  server: 178.239.155.45
   port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  uuid: 5185fcad-cc95-4b7e-8691-fe4136a07878
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v5p.sabermusic.ir
+  servername: itssafe.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: itssafe.ir
 proxy-groups:
 - name: PROXIES
   type: select
