@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - xiaohe
   type: vless
-  server: v5p.sabermusic.ir
+  server: 5.61.28.51
   port: 443
   uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
   udp: true
@@ -22,20 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: v5p.sabermusic.ir
-- name: 🇮🇷 IR 03 - xiaohe
-  type: vless
-  server: 178.239.155.45
-  port: 443
-  uuid: 5185fcad-cc95-4b7e-8691-fe4136a07878
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: itssafe.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: itssafe.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇮🇷 IR 01 - xiaohe
   - 🇮🇷 IR 02 - xiaohe
-  - 🇮🇷 IR 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇮🇷 IR 01 - xiaohe
   - 🇮🇷 IR 02 - xiaohe
-  - 🇮🇷 IR 03 - xiaohe
 rules:
 - MATCH,PROXIES
